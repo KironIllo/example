@@ -4,8 +4,5 @@ Numpy == 2.4.6
 Requests == 2.33.1
 Websocket-client == 1.9.0
 PyQuery == 2.0.1
-Pyinvesting == 0.31
-<<<<<<< HEAD
+Pyinvesting == 0.31 
 django-mathfilters
-=======
->>>>>>> 317698b3636bb9b646cc62784c68f91b20659981

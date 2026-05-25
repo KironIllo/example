@@ -46,6 +46,7 @@ def Profile_view(request):
             profit = current_value - data['total_cost']
             profit_percent = (profit / data['total_cost']) * 100 if data['total_cost'] > 0 else Decimal('0')
             portfel_list.append({
+                'asset_id': asset_id,
                 'name': data['name'],
                 'quantity': data['quantity'],
                 'avg_price': avg_price,

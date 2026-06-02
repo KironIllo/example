@@ -26,7 +26,8 @@ SECRET_KEY = 'django-insecure-89081rb0vt%ijyc0l3$003a($v8b%+yvaghw70eeh4+8n%v08+
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['1rxp-bmv1-hzph.gw-1a.dockhost.net', 'localhost', '127.0.0.1']
+CSRF_TRUSTED_ORIGINS = ['https://1rxp-bmv1-hzph.gw-1a.dockhost.net']
 
 
 # Application definition
@@ -77,7 +78,7 @@ WSGI_APPLICATION = 'Investings.wsgi.application'
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.sqlite3',
-        'NAME': BASE_DIR / 'db.sqlite3',
+        'NAME': BASE_DIR / 'data/db.sqlite3',
     }
 }
 
@@ -115,6 +116,13 @@ USE_TZ = True
 
 # Static files (CSS, JavaScript, Images)
 # https://docs.djangoproject.com/en/6.0/howto/static-files/
+
+CACHES = {
+    'default': {
+        'BACKEND': 'django.core.cache.backends.locmem.LocMemCache',
+        'LOCATION': 'unique-snowflake',
+    }
+}
 
 STATIC_URL = 'static/'
 

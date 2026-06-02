@@ -20,7 +20,7 @@ from MainApp import views
 from MainApp.modules import regi, logi, editi, profile, asset
 
 from django.conf.urls.static import static
-from .settings import STATIC_URL
+from .settings import STATIC_URL, STATIC_ROOT
 
 from MainApp.modules import asset_api
 
@@ -43,4 +43,4 @@ urlpatterns = [
     path('metals', views.Metals, name='metals'),
     path('asset/<str:ID>', asset.AssetDetail, name='asset'),  # ← добавить
     path('api/price/<str:ID>/', asset_api.get_asset_price, name='api_price'),
-] + static(STATIC_URL)
+] + static(STATIC_URL, document_root=STATIC_ROOT)

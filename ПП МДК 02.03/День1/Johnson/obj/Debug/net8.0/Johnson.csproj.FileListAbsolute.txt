@@ -1,0 +1,28 @@
+X:\MatMod\ПП МДК 02.03\День1\Johnson\bin\Debug\net8.0\Johnson.exe
+X:\MatMod\ПП МДК 02.03\День1\Johnson\bin\Debug\net8.0\Johnson.deps.json
+X:\MatMod\ПП МДК 02.03\День1\Johnson\bin\Debug\net8.0\Johnson.runtimeconfig.json
+X:\MatMod\ПП МДК 02.03\День1\Johnson\bin\Debug\net8.0\Johnson.dll
+X:\MatMod\ПП МДК 02.03\День1\Johnson\bin\Debug\net8.0\Johnson.pdb
+X:\MatMod\ПП МДК 02.03\День1\Johnson\obj\Debug\net8.0\Johnson.GeneratedMSBuildEditorConfig.editorconfig
+X:\MatMod\ПП МДК 02.03\День1\Johnson\obj\Debug\net8.0\Johnson.AssemblyInfoInputs.cache
+X:\MatMod\ПП МДК 02.03\День1\Johnson\obj\Debug\net8.0\Johnson.AssemblyInfo.cs
+X:\MatMod\ПП МДК 02.03\День1\Johnson\obj\Debug\net8.0\Johnson.csproj.CoreCompileInputs.cache
+X:\MatMod\ПП МДК 02.03\День1\Johnson\obj\Debug\net8.0\Johnson.dll
+X:\MatMod\ПП МДК 02.03\День1\Johnson\obj\Debug\net8.0\refint\Johnson.dll
+X:\MatMod\ПП МДК 02.03\День1\Johnson\obj\Debug\net8.0\Johnson.pdb
+X:\MatMod\ПП МДК 02.03\День1\Johnson\obj\Debug\net8.0\Johnson.genruntimeconfig.cache
+X:\MatMod\ПП МДК 02.03\День1\Johnson\obj\Debug\net8.0\ref\Johnson.dll
+E:\1Колледж\3 курс\УчПр май 2026\ПП МДК 02.03\День1\Johnson\bin\Debug\net8.0\Johnson.exe
+E:\1Колледж\3 курс\УчПр май 2026\ПП МДК 02.03\День1\Johnson\bin\Debug\net8.0\Johnson.deps.json
+E:\1Колледж\3 курс\УчПр май 2026\ПП МДК 02.03\День1\Johnson\bin\Debug\net8.0\Johnson.runtimeconfig.json
+E:\1Колледж\3 курс\УчПр май 2026\ПП МДК 02.03\День1\Johnson\bin\Debug\net8.0\Johnson.dll
+E:\1Колледж\3 курс\УчПр май 2026\ПП МДК 02.03\День1\Johnson\bin\Debug\net8.0\Johnson.pdb
+E:\1Колледж\3 курс\УчПр май 2026\ПП МДК 02.03\День1\Johnson\obj\Debug\net8.0\Johnson.GeneratedMSBuildEditorConfig.editorconfig
+E:\1Колледж\3 курс\УчПр май 2026\ПП МДК 02.03\День1\Johnson\obj\Debug\net8.0\Johnson.AssemblyInfoInputs.cache
+E:\1Колледж\3 курс\УчПр май 2026\ПП МДК 02.03\День1\Johnson\obj\Debug\net8.0\Johnson.AssemblyInfo.cs
+E:\1Колледж\3 курс\УчПр май 2026\ПП МДК 02.03\День1\Johnson\obj\Debug\net8.0\Johnson.csproj.CoreCompileInputs.cache
+E:\1Колледж\3 курс\УчПр май 2026\ПП МДК 02.03\День1\Johnson\obj\Debug\net8.0\Johnson.dll
+E:\1Колледж\3 курс\УчПр май 2026\ПП МДК 02.03\День1\Johnson\obj\Debug\net8.0\refint\Johnson.dll
+E:\1Колледж\3 курс\УчПр май 2026\ПП МДК 02.03\День1\Johnson\obj\Debug\net8.0\Johnson.pdb
+E:\1Колледж\3 курс\УчПр май 2026\ПП МДК 02.03\День1\Johnson\obj\Debug\net8.0\Johnson.genruntimeconfig.cache
+E:\1Колледж\3 курс\УчПр май 2026\ПП МДК 02.03\День1\Johnson\obj\Debug\net8.0\ref\Johnson.dll

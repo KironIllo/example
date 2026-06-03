@@ -1,0 +1,42 @@
+X:\MatMod\ПП МДК 02.03\День2\Prufer\bin\Debug\net8.0\Prufer.exe
+X:\MatMod\ПП МДК 02.03\День2\Prufer\bin\Debug\net8.0\Prufer.deps.json
+X:\MatMod\ПП МДК 02.03\День2\Prufer\bin\Debug\net8.0\Prufer.runtimeconfig.json
+X:\MatMod\ПП МДК 02.03\День2\Prufer\bin\Debug\net8.0\Prufer.dll
+X:\MatMod\ПП МДК 02.03\День2\Prufer\bin\Debug\net8.0\Prufer.pdb
+X:\MatMod\ПП МДК 02.03\День2\Prufer\obj\Debug\net8.0\Prufer.GeneratedMSBuildEditorConfig.editorconfig
+X:\MatMod\ПП МДК 02.03\День2\Prufer\obj\Debug\net8.0\Prufer.AssemblyInfoInputs.cache
+X:\MatMod\ПП МДК 02.03\День2\Prufer\obj\Debug\net8.0\Prufer.AssemblyInfo.cs
+X:\MatMod\ПП МДК 02.03\День2\Prufer\obj\Debug\net8.0\Prufer.csproj.CoreCompileInputs.cache
+X:\MatMod\ПП МДК 02.03\День2\Prufer\obj\Debug\net8.0\Prufer.dll
+X:\MatMod\ПП МДК 02.03\День2\Prufer\obj\Debug\net8.0\refint\Prufer.dll
+X:\MatMod\ПП МДК 02.03\День2\Prufer\obj\Debug\net8.0\Prufer.pdb
+X:\MatMod\ПП МДК 02.03\День2\Prufer\obj\Debug\net8.0\Prufer.genruntimeconfig.cache
+X:\MatMod\ПП МДК 02.03\День2\Prufer\obj\Debug\net8.0\ref\Prufer.dll
+E:\1Колледж\3 курс\ПП МДК 02.03\День2\Prufer\bin\Debug\net8.0\Prufer.exe
+E:\1Колледж\3 курс\ПП МДК 02.03\День2\Prufer\bin\Debug\net8.0\Prufer.deps.json
+E:\1Колледж\3 курс\ПП МДК 02.03\День2\Prufer\bin\Debug\net8.0\Prufer.runtimeconfig.json
+E:\1Колледж\3 курс\ПП МДК 02.03\День2\Prufer\bin\Debug\net8.0\Prufer.dll
+E:\1Колледж\3 курс\ПП МДК 02.03\День2\Prufer\bin\Debug\net8.0\Prufer.pdb
+E:\1Колледж\3 курс\ПП МДК 02.03\День2\Prufer\obj\Debug\net8.0\Prufer.GeneratedMSBuildEditorConfig.editorconfig
+E:\1Колледж\3 курс\ПП МДК 02.03\День2\Prufer\obj\Debug\net8.0\Prufer.AssemblyInfoInputs.cache
+E:\1Колледж\3 курс\ПП МДК 02.03\День2\Prufer\obj\Debug\net8.0\Prufer.AssemblyInfo.cs
+E:\1Колледж\3 курс\ПП МДК 02.03\День2\Prufer\obj\Debug\net8.0\Prufer.csproj.CoreCompileInputs.cache
+E:\1Колледж\3 курс\ПП МДК 02.03\День2\Prufer\obj\Debug\net8.0\Prufer.dll
+E:\1Колледж\3 курс\ПП МДК 02.03\День2\Prufer\obj\Debug\net8.0\refint\Prufer.dll
+E:\1Колледж\3 курс\ПП МДК 02.03\День2\Prufer\obj\Debug\net8.0\Prufer.pdb
+E:\1Колледж\3 курс\ПП МДК 02.03\День2\Prufer\obj\Debug\net8.0\Prufer.genruntimeconfig.cache
+E:\1Колледж\3 курс\ПП МДК 02.03\День2\Prufer\obj\Debug\net8.0\ref\Prufer.dll
+E:\1Колледж\3 курс\УчПр май 2026\ПП МДК 02.03\День2\Prufer\bin\Debug\net8.0\Prufer.exe
+E:\1Колледж\3 курс\УчПр май 2026\ПП МДК 02.03\День2\Prufer\bin\Debug\net8.0\Prufer.deps.json
+E:\1Колледж\3 курс\УчПр май 2026\ПП МДК 02.03\День2\Prufer\bin\Debug\net8.0\Prufer.runtimeconfig.json
+E:\1Колледж\3 курс\УчПр май 2026\ПП МДК 02.03\День2\Prufer\bin\Debug\net8.0\Prufer.dll
+E:\1Колледж\3 курс\УчПр май 2026\ПП МДК 02.03\День2\Prufer\bin\Debug\net8.0\Prufer.pdb
+E:\1Колледж\3 курс\УчПр май 2026\ПП МДК 02.03\День2\Prufer\obj\Debug\net8.0\Prufer.GeneratedMSBuildEditorConfig.editorconfig
+E:\1Колледж\3 курс\УчПр май 2026\ПП МДК 02.03\День2\Prufer\obj\Debug\net8.0\Prufer.AssemblyInfoInputs.cache
+E:\1Колледж\3 курс\УчПр май 2026\ПП МДК 02.03\День2\Prufer\obj\Debug\net8.0\Prufer.AssemblyInfo.cs
+E:\1Колледж\3 курс\УчПр май 2026\ПП МДК 02.03\День2\Prufer\obj\Debug\net8.0\Prufer.csproj.CoreCompileInputs.cache
+E:\1Колледж\3 курс\УчПр май 2026\ПП МДК 02.03\День2\Prufer\obj\Debug\net8.0\Prufer.dll
+E:\1Колледж\3 курс\УчПр май 2026\ПП МДК 02.03\День2\Prufer\obj\Debug\net8.0\refint\Prufer.dll
+E:\1Колледж\3 курс\УчПр май 2026\ПП МДК 02.03\День2\Prufer\obj\Debug\net8.0\Prufer.pdb
+E:\1Колледж\3 курс\УчПр май 2026\ПП МДК 02.03\День2\Prufer\obj\Debug\net8.0\Prufer.genruntimeconfig.cache
+E:\1Колледж\3 курс\УчПр май 2026\ПП МДК 02.03\День2\Prufer\obj\Debug\net8.0\ref\Prufer.dll

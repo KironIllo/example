@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\1\u041A\u043E\u043B\u043B\u0435\u0434\u0436\\3 \u043A\u0443\u0440\u0441\\\u0423\u0447\u041F\u0440 \u043C\u0430\u0439 2026\\\u041F\u041F \u041C\u0414\u041A 02.03\\\u0414\u0435\u043D\u044C3\\PruferBack\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EBDE2017-B773-4BC9-81DC-6E2CE2E0A4FA}|PruferBack.csproj|e:\\1\u043A\u043E\u043B\u043B\u0435\u0434\u0436\\3 \u043A\u0443\u0440\u0441\\\u0443\u0447\u043F\u0440 \u043C\u0430\u0439 2026\\\u043F\u043F \u043C\u0434\u043A 02.03\\\u0434\u0435\u043D\u044C3\\pruferback\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBDE2017-B773-4BC9-81DC-6E2CE2E0A4FA}|PruferBack.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\1\u041A\u043E\u043B\u043B\u0435\u0434\u0436\\3 \u043A\u0443\u0440\u0441\\\u0423\u0447\u041F\u0440 \u043C\u0430\u0439 2026\\\u041F\u041F \u041C\u0414\u041A 02.03\\\u0414\u0435\u043D\u044C3\\PruferBack\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "E:\\1\u041A\u043E\u043B\u043B\u0435\u0434\u0436\\3 \u043A\u0443\u0440\u0441\\\u0423\u0447\u041F\u0440 \u043C\u0430\u0439 2026\\\u041F\u041F \u041C\u0414\u041A 02.03\\\u0414\u0435\u043D\u044C3\\PruferBack\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAowC8AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T07:31:18.85Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

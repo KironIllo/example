@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "EY7i64RFWGM=",
+  "success": true,
+  "projectFilePath": "E:\\1Колледж\\3 курс\\УчПр май 2026\\ПП МДК 02.03\\День2\\Prufer\\Prufer.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Kiron\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.17\\microsoft.windowsdesktop.app.ref.8.0.17.nupkg.sha512",
+    "C:\\Users\\Kiron\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.17\\microsoft.netcore.app.ref.8.0.17.nupkg.sha512",
+    "C:\\Users\\Kiron\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.17\\microsoft.aspnetcore.app.ref.8.0.17.nupkg.sha512",
+    "C:\\Users\\Kiron\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\8.0.17\\microsoft.netcore.app.host.win-x64.8.0.17.nupkg.sha512"
+  ],
+  "logs": []
+}
